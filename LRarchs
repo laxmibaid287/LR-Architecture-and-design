@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Architecture & Interior Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <h2>Studio Archi</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-text">
+    <h1>Architecture & Interior Design</h1>
+    <p>Designing timeless spaces with precision and elegance</p>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    We are a creative architecture and interior design studio specializing in
+    residential, commercial, and luxury spaces. Our focus is clean design,
+    functionality, and premium finishes.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services-grid">
+    <div>Architectural Design</div>
+    <div>Interior Design</div>
+    <div>3D Visualization</div>
+    <div>Turnkey Projects</div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Our Work</h2>
+  <div class="portfolio-grid">
+    <div class="box">Project 1</div>
+    <div class="box">Project 2</div>
+    <div class="box">Project 3</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: yourstudio@email.com</p>
+  <p>Phone: +91 XXXXXXXXXX</p>
+</section>
+
+<footer>
+  <p>© 2026 Studio Archi. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
